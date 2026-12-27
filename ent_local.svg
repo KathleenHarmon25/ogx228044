@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg [ <!ENTITY foo "BAR"> ]>
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="120">
+  <rect width="320" height="120" fill="#ff00ff"/>
+  <text x="10" y="40" font-size="20" fill="#000000">&foo;</text>
+</svg>
